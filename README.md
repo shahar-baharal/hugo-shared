@@ -134,7 +134,7 @@ recipient is a verified address. Live on flynoam.com since 2026-11-16 (why:
 
 | Piece | Where | Does |
 |---|---|---|
-| Form | HugoBlox: the fork's `inquiry-form` block (`baharal-hugoblox/modules/blox/blox/inquiry-form/README.md`). Other themes: any form that sends the request below | Renders the fields from the block's `content`, posts JSON |
+| Form | HugoBlox: the fork's `inquiry-form` block (`themes/baharal-hugoblox/modules/blox/blox/inquiry-form/README.md`). Other themes: any form that sends the request below | Renders the fields from the block's `content`, posts JSON |
 | Worker | `assets/inquiry/worker.js` | `POST /api/inquiry`: same-origin and honeypot checks, then one email via the `EMAIL` binding (plus an optional copy, below) |
 | Template | `assets/inquiry/email.js` | `render(fields) → {html, text}`: pure function, no Worker APIs |
 | Preview | `tools/inquiry/preview.js` | `node preview.js < sample.json > out.html` (or `--text`) |
